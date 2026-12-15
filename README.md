@@ -158,10 +158,13 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 <a href="https://leetcode.com/u/Purva_Nigade/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="55" height="55" alt="LeetCode"/></a>&nbsp;&nbsp;
 <a href="https://codeforces.com/profile/purvanigade67"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="55" height="55" alt="Codeforces"/></a>&nbsp;&nbsp;
 <a href="https://www.geeksforgeeks.org/profile/purvanizsp6"><img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="55" height="55" alt="GeeksforGeeks"/></a>&nbsp;&nbsp;
-<a href="https://atcoder.jp/users/purvanigade_2205"><img src="https://cdn.simpleicons.org/atcoder/FFFFFF" width="55" height="55" alt="AtCoder"/></a>&nbsp;&nbsp;
-<a href="https://codolio.com/profile/Purva_225"><img src="https://img.shields.io/badge/Codolio-6366f1?style=for-the-badge" height="40" alt="Codolio"/></a>
+<a href="https://atcoder.jp/users/purvanigade_2205"><img src="assets/atcoder.png" width="55" height="55" alt="AtCoder"/></a>&nbsp;&nbsp;
+<a href="https://codolio.com/profile/Purva_225"><img src="assets/codolio.png" width="55" height="55" alt="Codolio"/></a>
 
 </div>
+
+---
+
 ## 📈 04 / GitHub Activity
 
 <div align="center">
