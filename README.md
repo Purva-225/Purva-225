@@ -142,12 +142,12 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Purva-225&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Purva-225&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Purva-225&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com/?user=Purva-225&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Purva-225&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
+<img src="https://ghchart.rshah.org/2563eb/Purva-225" alt="Contribution chart" width="100%"/>
 
 </div>
 
