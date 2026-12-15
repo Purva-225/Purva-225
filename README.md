@@ -1,193 +1,172 @@
-
+<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-# PURVA NIGADE
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2563eb,100:7c3aed&height=230&section=header&text=Purva%20Nigade&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%C2%B7%20Data%20Analytics%20%C2%B7%20Artificial%20Intelligence&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Purva Nigade banner"/>
 
-### Software Engineering · Data Analytics · Artificial Intelligence
+<a href="https://github.com/Purva-225">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=700&lines=I+turn+ideas+into+practical+software.;I+find+stories+hidden+in+data.;DSA+in+C%2B%2B+%7C+Python+%7C+SQL+%7C+Power+BI;AWS+Builders+Center+Hackathon+Winner+%F0%9F%8F%86" alt="Typing animation"/>
+</a>
 
-**I turn ideas into practical software and data-driven solutions.**
-
-[Portfolio](https://purva-225.github.io/) ·
-[GitHub](https://github.com/Purva-225) ·
-[LinkedIn](https://www.linkedin.com/in/purva-nigade-9b08a235a/) ·
-[Email](mailto:purvanigade6@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071426,50:123C69,100:2563EB&height=3&section=header" width="100%" alt="Blue divider"/>
+<p>
+  <a href="https://purva-225.github.io"><img src="https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Purva-225&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
+</p>
 
 </div>
 
-## 01 / ENGINEERING PROFILE
+---
 
-I'm an Information Technology undergraduate at **Walchand College of Engineering, Sangli (2029)**, interested in software development, data analytics, and AI.
+## 👩‍💻 01 / Engineering Profile
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  🎓 B.Tech, Information Technology  ·  Class of 2029          │
+│  🏫 Walchand College of Engineering, Sangli                   │
+│  🎯 Software Development · Data Analytics · AI                │
+│  🔭 Currently: DSA in C++, end-to-end analytics projects      │
+└──────────────────────────────────────────────────────────────┘
+```
 
 I enjoy breaking down complex problems, understanding the data behind them, and building solutions that are useful beyond the code itself.
 
-| Focus | What I'm working on |
-|:--|:--|
+| 🧭 Focus | 🔧 What I'm working on |
+| :-- | :-- |
 | **Problem Solving** | Data Structures & Algorithms in C++ |
 | **Data & Insights** | Python, Pandas, NumPy, SQL, Power BI |
-| **Software Development** | Building web applications and project workflows |
-| **AI & Emerging Tech** | Exploring machine learning, AI, cloud, and cybersecurity |
+| **Software Development** | Web applications and project workflows |
+| **AI & Emerging Tech** | Machine learning, AI, cloud, and cybersecurity |
 
 ---
 
-## 02 / SELECTED PROJECTS
-
-> A selection of projects that demonstrate my interests across software, analytics, and problem-solving.
+## 🚀 02 / Selected Projects
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏠 Domestic Worker Platform
-
-**Software · Matching · Data**
-
-A platform concept for connecting households with suitable domestic workers based on service needs, location, availability, and budget.
-
-- Worker discovery and matching
-- Service and location filtering
-- Salary and availability information
-- Ratings and reviews
-
-**Stack:** Python
-
-[Explore the repository →](YOUR_DOMESTIC_WORKER_REPO_URL)
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 E-Commerce Analytics
-
-**Data Analytics · Business Intelligence**
-
-An analytics project focused on uncovering e-commerce sales patterns and customer behavior.
-
-- Data cleaning and exploration
-- SQL-based analysis
-- Product and regional insights
-- Visualizations and dashboard development
-
-**Stack:** Python · Pandas · NumPy · SQL · Power BI
-
-[Explore the repository →](YOUR_ECOMMERCE_REPO_URL)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 AI Chatbot
-
-**Artificial Intelligence · Applications**
-
-Exploring conversational interfaces, chatbot workflows, and application logic.
-
-**Stack:** Python · AI
-
-[Explore the repository →](YOUR_AI_CHATBOT_REPO_URL)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎮 Math Forge
-
-**Web Development · Interactive Learning**
-
-A gamified mathematics learning experience designed to make practice more engaging.
-
-**Stack:** HTML · CSS · JavaScript
-
-[Explore the repository →](YOUR_MATH_FORGE_REPO_URL)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔗 Linked List Practice
-
-**C++ · Data Structures**
-
-Implementations and practice problems covering linked-list operations and fundamental data structure concepts.
-
-**Stack:** C++ · DSA
-
-[Explore the repository →](YOUR_LINKED_LIST_REPO_URL)
-
-</td>
-<td width="50%" valign="top">
-
-### 💻 DSA Learning Journey
-
-**Algorithms · Consistent Practice**
-
-A collection of problem-solving exercises and implementations as I strengthen my programming fundamentals.
-
-**Stack:** C++ · DSA
-
-[Explore the repository →](YOUR_DSA_REPO_URL)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏠 Domestic Worker Platform</h3>
+      <sub><b>Software · Matching · Data</b></sub>
+      <p>Connects households with suitable domestic workers based on service needs, location, availability, and budget.</p>
+      <ul>
+        <li>Worker discovery and matching</li>
+        <li>Service and location filtering</li>
+        <li>Salary and availability info</li>
+        <li>Ratings and reviews</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/><br/><br/>
+      <a href="https://github.com/Purva-225/homematch"><b>Explore the repository →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 E-Commerce Analytics</h3>
+      <sub><b>Data Analytics · Business Intelligence</b></sub>
+      <p>Uncovers e-commerce sales patterns and customer behavior through cleaning, SQL analysis, and dashboards.</p>
+      <ul>
+        <li>Data cleaning and exploration</li>
+        <li>SQL-based analysis</li>
+        <li>Product and regional insights</li>
+        <li>Visualizations and dashboards</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/><br/><br/>
+      <a href="https://github.com/Purva-225?tab=repositories&q=ecommerce"><b>Explore the repository →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Chatbot</h3>
+      <sub><b>Artificial Intelligence · Applications</b></sub>
+      <p>Exploring conversational interfaces, chatbot workflows, and application logic.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/AI-7c3aed?style=flat-square" alt="AI"/><br/><br/>
+      <a href="https://github.com/Purva-225/AI-Chatbot-Code-project-"><b>Explore the repository →</b></a>
+    </td>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔗 Linked List Practice</h3>
+      <sub><b>C++ · Data Structures</b></sub>
+      <p>Implementations and practice problems covering linked-list operations and core data structure concepts.</p>
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+      <img src="https://img.shields.io/badge/DSA-2563eb?style=flat-square" alt="DSA"/><br/><br/>
+      <a href="https://github.com/Purva-225?tab=repositories&q=linked"><b>Explore the repository →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 DSA Learning Journey</h3>
+      <sub><b>Algorithms · Consistent Practice</b></sub>
+      <p>Problem-solving exercises and implementations as I strengthen my programming fundamentals, including bit manipulation.</p>
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+      <img src="https://img.shields.io/badge/DSA-2563eb?style=flat-square" alt="DSA"/><br/><br/>
+      <a href="https://github.com/Purva-225/DSA"><b>Explore the repository →</b></a>
+    </td>
+  </tr>
 </table>
 
 ---
 
-## 03 / TECHNICAL TOOLKIT
+## 🧰 03 / Technical Toolkit
+
+**Languages**
+
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+
+**Web Development**
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages"/>
+
+**Data & Databases**
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+
+**Developer Tools**
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+
+> *Tools reflect my current learning and project experience; proficiency varies by tool.*
+
+---
+
+## 📈 04 / GitHub Activity
 
 <div align="center">
 
-**LANGUAGES**
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Purva-225&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Purva-225&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
 
-<img src="https://skillicons.dev/icons?i=cpp,python,c,js" alt="C++, Python, C and JavaScript"/>
+<img src="https://streak-stats.demolab.com/?user=Purva-225&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-**WEB DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,nodejs,express" alt="Web development technologies"/>
-
-**DATA & DATABASES**
-
-<img src="https://skillicons.dev/icons?i=pandas,numpy,mysql,mongodb" alt="Data and database tools"/>
-
-**DEVELOPER TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Developer tools"/>
-
-</div>
-
-**Analytics:** SQL · Pandas · NumPy · Power BI
-
-*Tools and technologies reflect my current learning and project experience; proficiency varies by tool.*
-
----
-
-## 04 / GITHUB ACTIVITY
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Purva-225&show_icons=true&hide_border=true&bg_color=071426&title_color=60A5FA&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" alt="GitHub contribution statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Purva-225&layout=compact&hide_border=true&bg_color=071426&title_color=60A5FA&text_color=CBD5E1" alt="Most used programming languages"/>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Purva-225&hide_border=true&background=071426&ring=60A5FA&fire=38BDF8&currStreakLabel=60A5FA" alt="GitHub contribution streak"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Purva-225&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
 
 </div>
 
 ---
 
-## 05 / LEADERSHIP & ACHIEVEMENTS
+## 🏆 05 / Leadership & Achievements
 
-- 🏆 **AWS Builders Center Hackathon** — Winner
-- 🥈 **TechExpo** — Runner-up
-- 🤝 **Team Leadership** — Team coordination and task distribution during a hackathon
-
-*Achievement details can be expanded with the event year, your specific contribution, and project outcomes.*
+| | Achievement |
+| :-: | :-- |
+| 🏆 | **AWS Builders Center Hackathon — Winner** |
+| 🥈 | **TechExpo — Runner-up** |
+| 🥈 | **NPTEL Elite Exam - SECYRED 88% WITH SILVER MEDAL** |
+| 🤝 | **Team Leadership** — coordinated the team and distributed tasks during a hackathon |
 
 ---
 
-## 06 / CURRENT DIRECTION
+## 🎯 06 / Current Direction
 
+- [x] Build consistency in DSA with C++ (daily commits on `DSA` and `Bit-Manipulation`)
 - [ ] Strengthen DSA and problem-solving fundamentals
 - [ ] Build end-to-end data analytics projects
 - [ ] Develop interactive dashboards and data visualizations
@@ -199,16 +178,16 @@ A collection of problem-solving exercises and implementations as I strengthen my
 
 <div align="center">
 
-### LET'S BUILD SOMETHING MEANINGFUL.
+### ✨ Let's build something meaningful.
 
-Interested in technology, analytical thinking, and collaborative projects.
+*Interested in technology, analytical thinking, and collaborative projects.*
 
-[**Explore My Portfolio ↗**](https://purva-225.github.io/)
-
-[GitHub](https://github.com/Purva-225) ·
-[LinkedIn](https://www.linkedin.com/in/purva-nigade-9b08a235a/) ·
-[Email](mailto:purvanigade6@gmail.com)
+<a href="https://purva-225.github.io"><img src="https://img.shields.io/badge/Explore_My_Portfolio_↗-2563eb?style=for-the-badge" alt="Explore my portfolio"/></a>
+<br/>
+<a href="https://github.com/Purva-225/homematch"><img src="https://img.shields.io/badge/View_HomeMatch_Project_↗-16a34a?style=for-the-badge" alt="View HomeMatch project"/></a>
 
 <sub>Designed with curiosity. Built through iteration. Improved every day.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0f2027&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
