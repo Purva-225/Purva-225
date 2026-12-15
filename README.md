@@ -190,9 +190,10 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 
 <a href="https://purva-225.github.io"><img src="https://img.shields.io/badge/Explore_My_Portfolio_↗-2563eb?style=for-the-badge" alt="Explore my portfolio"/></a>
 <br/>
+
 <a href="https://github.com/Purva-225/homematch"><img src="https://img.shields.io/badge/View_HomeMatch_Project_↗-16a34a?style=for-the-badge" alt="View HomeMatch project"/></a>
 
-<sub>Designed with curiosity. Built through iteration. Improved every day.</sub>
+<sub>💙 Thanks for visiting!</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0f2027&height=110&section=footer" width="100%" alt="Footer"/>
 
