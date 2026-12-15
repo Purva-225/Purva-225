@@ -147,7 +147,7 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 
 <img src="https://streak-stats.demolab.com/?user=Purva-225&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img src="https://ghchart.rshah.org/2563eb/Purva-225" alt="Contribution chart" width="80%"/>
+<img src="https://raw.githubusercontent.com/Purva-225/Purva-225/output/github-snake-dark.svg" alt="Contribution graph" width="100%"/>
 
 </div>
 
@@ -158,8 +158,9 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 | | Achievement |
 | :-: | :-- |
 | 🏆 | **AWS Builders Center Hackathon — Winner** |
+| 🎓 | **98.96 Percentile in MHTCET 2025** |
 | 🥈 | **TechExpo — Runner-up** |
-| 🥈 | **NPTEL Elite Exam - SECYRED 88% WITH SILVER MEDAL** |
+| 🎯 | **NPTEL Elite Exam - SECYRED 88% WITH SILVER MEDAL** |
 | 🤝 | **Team Leadership** — coordinated the team and distributed tasks during a hackathon |
 
 ---
