@@ -18,15 +18,11 @@
 
 ---
 
-## 👩‍💻 01 / Engineering Profile
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  🎓 B.Tech, Information Technology  ·  Class of 2029          │
-│  🏫 Walchand College of Engineering, Sangli                   │
-│  🎯 Software Development · Data Analytics · AI                │
-│  🔭 Currently: DSA in C++, end-to-end analytics projects      │
-└──────────────────────────────────────────────────────────────┘
+## 👨‍💻 About Me
+Purva Nigade
+🎓 Information Technology at WCE Sangli
+💻 Building full-stack production systems with React, Node.js, Express, MongoDB, GraphQL, and real-time technologies
+Focused on backend/full-stack engineering, DSA, competitive programming, AI-powered applications, and open source.
 ```
 
 I enjoy breaking down complex problems, understanding the data behind them, and building solutions that are useful beyond the code itself.
@@ -40,7 +36,7 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 
 ---
 
-## 🚀 02 / Selected Projects
+## 🚀 Selected Projects
 
 <table>
   <tr>
@@ -106,7 +102,7 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 
 ---
 
-## 🧰 03 / Technical Toolkit
+## 🧰 Technical Toolkit
 
 **Languages**
 
@@ -165,7 +161,7 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 
 ---
 
-## 📈 04 / GitHub Activity
+## 📈 GitHub Activity
 
 <div align="center">
 
@@ -180,7 +176,7 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 
 ---
 
-## 🏆 05 / Leadership & Achievements
+## 🏆 Leadership & Achievements
 
 | | Achievement |
 | :-: | :-- |
@@ -192,9 +188,9 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 
 ---
 
-## 🎯 06 / Current Direction
+## 🎯 Current Direction
 
-- [x] Build consistency in DSA with C++ (daily commits on `DSA` and `Bit-Manipulation`)
+- [ ] Build consistency in DSA with C++ (daily commits on `DSA` and `Bit-Manipulation`)
 - [ ] Strengthen DSA and problem-solving fundamentals
 - [ ] Build end-to-end data analytics projects
 - [ ] Develop interactive dashboards and data visualizations
