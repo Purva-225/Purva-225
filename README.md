@@ -147,7 +147,7 @@ I enjoy breaking down complex problems, understanding the data behind them, and 
 
 <img src="https://streak-stats.demolab.com/?user=Purva-225&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img src="https://ghchart.rshah.org/2563eb/Purva-225" alt="Contribution chart" width="100%"/>
+<img src="https://ghchart.rshah.org/2563eb/Purva-225" alt="Contribution chart" width="80%"/>
 
 </div>
 
